@@ -1,31 +1,27 @@
 [
   {
     "keyword": "first",
+    "count": 54
+  },
+  {
+    "keyword": "post",
+    "count": 41
+  },
+  {
+    "keyword": "appeared",
     "count": 41
   },
   {
     "keyword": "space",
-    "count": 40
-  },
-  {
-    "keyword": "post",
-    "count": 31
-  },
-  {
-    "keyword": "appeared",
-    "count": 31
+    "count": 39
   },
   {
     "keyword": "from",
-    "count": 18
-  },
-  {
-    "keyword": "nasa",
-    "count": 18
+    "count": 16
   },
   {
     "keyword": "this",
-    "count": 13
+    "count": 14
   },
   {
     "keyword": "orbital",
@@ -38,5 +34,9 @@
   {
     "keyword": "satellite.",
     "count": 11
+  },
+  {
+    "keyword": "spacenews.",
+    "count": 10
   }
 ]
