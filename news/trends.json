@@ -1,42 +1,42 @@
 [
   {
-    "keyword": "space",
-    "count": 55
+    "keyword": "first",
+    "count": 41
   },
   {
-    "keyword": "first",
-    "count": 52
+    "keyword": "space",
+    "count": 40
   },
   {
     "keyword": "post",
-    "count": 41
+    "count": 31
   },
   {
     "keyword": "appeared",
-    "count": 41
+    "count": 31
   },
   {
     "keyword": "from",
     "count": 18
   },
   {
+    "keyword": "nasa",
+    "count": 18
+  },
+  {
     "keyword": "this",
-    "count": 14
-  },
-  {
-    "keyword": "that",
-    "count": 14
-  },
-  {
-    "keyword": "earth",
     "count": 13
   },
   {
-    "keyword": "launch",
+    "keyword": "orbital",
     "count": 12
   },
   {
-    "keyword": "spacex",
+    "keyword": "that",
     "count": 12
+  },
+  {
+    "keyword": "satellite.",
+    "count": 11
   }
 ]

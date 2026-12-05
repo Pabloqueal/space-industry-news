@@ -1,15 +1,11 @@
 [
   {
     "company": "NASA",
-    "mentions": 11
+    "mentions": 9
   },
   {
     "company": "SpaceX",
-    "mentions": 8
-  },
-  {
-    "company": "Blue Origin",
-    "mentions": 2
+    "mentions": 4
   },
   {
     "company": "ESA",
@@ -17,6 +13,10 @@
   },
   {
     "company": "Lockheed Martin",
+    "mentions": 1
+  },
+  {
+    "company": "Blue Origin",
     "mentions": 1
   }
 ]
