@@ -1,11 +1,11 @@
 [
   {
     "keyword": "first",
-    "count": 57
+    "count": 55
   },
   {
     "keyword": "space",
-    "count": 41
+    "count": 44
   },
   {
     "keyword": "post",
@@ -17,19 +17,15 @@
   },
   {
     "keyword": "from",
-    "count": 20
-  },
-  {
-    "keyword": "nasa",
-    "count": 18
+    "count": 19
   },
   {
     "keyword": "this",
-    "count": 15
+    "count": 18
   },
   {
     "keyword": "that",
-    "count": 15
+    "count": 17
   },
   {
     "keyword": "orbital",
@@ -37,6 +33,10 @@
   },
   {
     "keyword": "spacex",
+    "count": 12
+  },
+  {
+    "keyword": "nasa",
     "count": 12
   }
 ]
