@@ -1,11 +1,11 @@
 [
   {
-    "keyword": "first",
-    "count": 52
+    "keyword": "space",
+    "count": 58
   },
   {
-    "keyword": "space",
-    "count": 46
+    "keyword": "first",
+    "count": 52
   },
   {
     "keyword": "post",
@@ -16,27 +16,27 @@
     "count": 40
   },
   {
+    "keyword": "nasa",
+    "count": 20
+  },
+  {
     "keyword": "from",
-    "count": 21
+    "count": 16
   },
   {
     "keyword": "mission",
-    "count": 19
-  },
-  {
-    "keyword": "nasa",
-    "count": 17
+    "count": 14
   },
   {
     "keyword": "this",
-    "count": 13
+    "count": 12
   },
   {
-    "keyword": "nasa\u2019s",
-    "count": 13
+    "keyword": "satellite",
+    "count": 12
   },
   {
-    "keyword": "spacenews.",
-    "count": 10
+    "keyword": "launches",
+    "count": 11
   }
 ]
