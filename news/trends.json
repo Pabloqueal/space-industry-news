@@ -1,7 +1,7 @@
 [
   {
     "keyword": "space",
-    "count": 60
+    "count": 70
   },
   {
     "keyword": "first",
@@ -9,34 +9,34 @@
   },
   {
     "keyword": "post",
-    "count": 38
+    "count": 39
   },
   {
     "keyword": "appeared",
-    "count": 38
+    "count": 39
+  },
+  {
+    "keyword": "nasa",
+    "count": 18
   },
   {
     "keyword": "launch",
-    "count": 12
+    "count": 17
+  },
+  {
+    "keyword": "from",
+    "count": 16
   },
   {
     "keyword": "satellite",
-    "count": 11
+    "count": 13
+  },
+  {
+    "keyword": "nasa\u2019s",
+    "count": 12
   },
   {
     "keyword": "contract",
     "count": 11
-  },
-  {
-    "keyword": "force",
-    "count": 10
-  },
-  {
-    "keyword": "from",
-    "count": 10
-  },
-  {
-    "keyword": "nasaspaceflight.com.",
-    "count": 10
   }
 ]
