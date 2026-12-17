@@ -1,11 +1,11 @@
 [
   {
     "keyword": "space",
-    "count": 70
+    "count": 61
   },
   {
     "keyword": "first",
-    "count": 47
+    "count": 51
   },
   {
     "keyword": "post",
@@ -16,16 +16,16 @@
     "count": 39
   },
   {
-    "keyword": "nasa",
-    "count": 18
-  },
-  {
     "keyword": "launch",
-    "count": 17
+    "count": 19
   },
   {
     "keyword": "from",
-    "count": 16
+    "count": 17
+  },
+  {
+    "keyword": "nasa",
+    "count": 17
   },
   {
     "keyword": "satellite",
@@ -36,7 +36,7 @@
     "count": 12
   },
   {
-    "keyword": "contract",
+    "keyword": "agency",
     "count": 11
   }
 ]
