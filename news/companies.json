@@ -1,22 +1,18 @@
 [
   {
     "company": "NASA",
-    "mentions": 23
+    "mentions": 19
   },
   {
     "company": "SpaceX",
-    "mentions": 2
-  },
-  {
-    "company": "Rocket Lab",
-    "mentions": 2
-  },
-  {
-    "company": "Boeing",
-    "mentions": 1
+    "mentions": 3
   },
   {
     "company": "ESA",
+    "mentions": 1
+  },
+  {
+    "company": "Rocket Lab",
     "mentions": 1
   }
 ]
