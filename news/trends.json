@@ -1,42 +1,42 @@
 [
   {
-    "keyword": "space",
-    "count": 44
+    "keyword": "first",
+    "count": 60
   },
   {
-    "keyword": "first",
+    "keyword": "space",
+    "count": 46
+  },
+  {
+    "keyword": "post",
     "count": 40
   },
   {
     "keyword": "appeared",
-    "count": 31
+    "count": 40
   },
   {
-    "keyword": "post",
-    "count": 30
+    "keyword": "launch",
+    "count": 19
   },
   {
     "keyword": "nasa",
-    "count": 20
+    "count": 19
+  },
+  {
+    "keyword": "flight",
+    "count": 18
   },
   {
     "keyword": "2026",
+    "count": 18
+  },
+  {
+    "keyword": "starship",
+    "count": 18
+  },
+  {
+    "keyword": "spacex",
     "count": 16
-  },
-  {
-    "keyword": "that",
-    "count": 11
-  },
-  {
-    "keyword": "spacenews.",
-    "count": 10
-  },
-  {
-    "keyword": "satellite",
-    "count": 10
-  },
-  {
-    "keyword": "moon",
-    "count": 10
   }
 ]
