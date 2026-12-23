@@ -1,10 +1,14 @@
 [
   {
     "company": "NASA",
-    "mentions": 24
+    "mentions": 23
   },
   {
     "company": "SpaceX",
-    "mentions": 10
+    "mentions": 9
+  },
+  {
+    "company": "ESA",
+    "mentions": 1
   }
 ]
