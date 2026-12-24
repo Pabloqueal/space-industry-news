@@ -1,30 +1,30 @@
 [
   {
     "keyword": "first",
-    "count": 59
+    "count": 45
   },
   {
     "keyword": "space",
-    "count": 46
+    "count": 40
   },
   {
     "keyword": "post",
-    "count": 40
+    "count": 30
   },
   {
     "keyword": "appeared",
-    "count": 40
-  },
-  {
-    "keyword": "launch",
-    "count": 28
+    "count": 30
   },
   {
     "keyword": "2026",
-    "count": 26
+    "count": 23
   },
   {
     "keyword": "nasa",
+    "count": 21
+  },
+  {
+    "keyword": "mission",
     "count": 18
   },
   {
@@ -32,11 +32,11 @@
     "count": 17
   },
   {
-    "keyword": "flight",
-    "count": 16
+    "keyword": "spacex",
+    "count": 13
   },
   {
-    "keyword": "mission",
-    "count": 15
+    "keyword": "launch",
+    "count": 12
   }
 ]
